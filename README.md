@@ -26,8 +26,7 @@ My Projects
 1. Supermarket Sales Analysis
 
 - Tools: Python, Pandas, Matplotlib
-- 
-[View Project](./projects/supermarket-sales-analysis/README.md)
+- [View Project](./projects/supermarket-sales-analysis/README.md)
 
 2. Retail Sales Analysis using SQL and Excel
 

@@ -28,6 +28,7 @@ My Projects
 - Tools: Python, Pandas, Matplotlib
 - 
 [View Project](./projects/supermarket-sales-analysis/README.md)
+
 2. Retail Sales Analysis using SQL and Excel
 
 - Tools: SQL, Python, Excel
